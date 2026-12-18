@@ -1,0 +1,23 @@
+services:
+  ollama:
+    image: ${OLLAMA_IMAGE:?}
+    pull_policy: never
+    restart: unless-stopped
+    gpus: all
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - type: bind
+        source: ${OLLAMA_MODELS_DIR:?}
+        target: /root/.ollama/models
+        bind:
+          create_host_path: false
+    networks:
+      - shared
+networks:
+  shared:
+    name: ${SHARED_NETWORK:?}
+    external: true

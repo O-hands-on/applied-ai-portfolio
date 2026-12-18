@@ -1,0 +1,20 @@
+{
+  "header": {
+    "customer": "取引先",
+    "order_number": "注文番号",
+    "order_date": "注文日",
+    "delivery_date": "納期",
+    "delivery_address": "納品先"
+  },
+  "lines": {
+    "name": "品名",
+    "code": "品番",
+    "quantity": "数量",
+    "unit_price": "単価"
+  },
+  "own": {
+    "customer": "見本受注室",
+    "address": "架空町 0-0",
+    "phone": "000-0000-0000"
+  }
+}

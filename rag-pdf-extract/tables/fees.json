@@ -1,0 +1,9 @@
+{
+  "source": "fees.pdf",
+  "page": 1,
+  "header_token": "正式区分",
+  "columns": {
+    "区分": "利用区分",
+    "料金単位": "料金（単位）"
+  }
+}

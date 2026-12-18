@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.pytest-work/
+samples/
+index/
+events/
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.html
+*.npz
+*.png
+*.jpg
+*.jpeg

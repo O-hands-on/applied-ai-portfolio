@@ -1,0 +1,10 @@
+# 分類  名前。apt は 名前=版 も指定できる。
+# Dify に使う全イメージ行を追加する。
+image nvidia/cuda:12.4.1-base-ubuntu22.04
+image ollama/ollama:0.6.8
+model llama3.2:3b
+apt docker-ce
+apt docker-ce-cli
+apt containerd.io
+apt docker-compose-plugin
+apt nvidia-container-toolkit

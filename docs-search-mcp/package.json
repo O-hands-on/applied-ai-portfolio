@@ -1,0 +1,16 @@
+{
+  "name": "docs-search-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "手元の文書を MCP クライアントから一覧・検索・閲覧するサーバー（外部パッケージなし）",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "samples": "node make-samples.mjs samples",
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
